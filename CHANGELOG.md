@@ -1,5 +1,62 @@
 # Changelog
 
+## 1.6.0
+
+Everything since 1.2.2. Versions 1.3 to 1.5 were built but not released on their own, so their changes are listed here.
+
+### Added
+
+- **View rail:** a block at the bottom of Power BI's left view rail with your pinned tools and a Tools button that opens the menu beside the rail. Pin from the menu; right-click a pin to turn it off, move it or unpin it; drag to reorder. A tool that is on shows a quiet tile, and one that does not work in the open view is dimmed with a tooltip saying where it works.
+- **Bookmarks (Ctrl+Alt+B):** an inspector inside Power BI's own Bookmarks pane. It adds search, a This page only switch and a heading per page, glyphs for what each bookmark carries, and a breakdown under the row with only what it sets. Selecting a bookmark outlines its visuals on the page: dashed amber where it hides, solid green where it shows, and a blue "sets" tag on each slicer it sets. "Only outlines it" makes a click inspect without applying. Read-only.
+- **Color vision (Ctrl+Alt+V):** a badge on each visual whose series or category colors merge for readers with deuteranopia, protanopia or tritanopia, with replacements from the report theme or the Okabe-Ito set to copy, and a switch that simulates the whole page.
+- **Page list:** right-click the Previous or Next page arrows, or press Ctrl+Alt+P, for a searchable list of pages with First page and Last page. Shift+right-click still opens Power BI's own list.
+- **Layout QA Fix:** writes a marked visual's suggested position into its own file (position and size only), with "Let Stencil write report files" on.
+- **Model view modes:** a View, Annotate and Arrange switch on the diagram. Arrange (Ctrl+Alt+O) lays the open layout's tables out in one of three styles by dragging them in Power BI, with Put back. Annotate (Ctrl+Alt+N) has a tool rail, an edit bar and a bottom panel; drawings can be selected, moved, resized, copied and nudged; Group starts from the tables you select.
+- **Trace:** click a start table and an end table to light up the shortest route over the layout's relationships, on Power BI's own lines. A shown trace is remembered per layout.
+- **Model check (Ctrl+Alt+M):** best practice rules for the report's semantic model, read from its saved files (TMDL or model.bim). It has 30 rules from Microsoft's BPARules.json, one of its own (a date/time column shown as a date can hold a time and miss its calendar table), rules stored in the model, and your Tabular Editor rules when "Read my Tabular Editor Best Practice rules" is on. Badges show on Data pane rows, Model view tables, fields and relationship lines, and Table view column headers; a key mark shows relationship columns. Each card has Copy fix (a C# script for Tabular Editor 2 or 3) and Open in Tabular Editor. Read-only, and the model is read only when the "Model check" setting is on (off by default).
+- **Tabular Editor hints:** a row over each table group in the Data pane, and chips for object-level security, partitions and incremental refresh, perspectives and translations, each with a card that says what Tabular Editor does with it. One switch hides them. Help has a "When Tabular Editor helps" tab.
+- **Reading check (Ctrl+Alt+R):** warns on every visual that another visual overlaps while Maintain layer order is off, and checks header icons against AE defaults or the report's theme. Two card buttons, "Turn header off" and "Turn on Maintain layer order", press Power BI's own Format pane switches.
+- **Model view notes (Ctrl+Alt+N, in Model view):** text, shapes and containers on the diagram, notes beside tables, and traces, in Annotate or from a right-click. Text and shapes are pinned to the nearest table and move with it. Notes are saved in `<report>.model-notes.json` beside the .pbip (with "Let Stencil write report files" on), so they travel with the project and Git, or kept on this PC. A file changed under your edits asks which notes to keep.
+- **Stencil templates:** a gallery of ten templates in three groups (Overview, Detail, Compare), each with or without scrims, plus your own and the older layouts.
+- **Stencil scrims:** select blocks (Shift+click, Shift+drag a box, Ctrl+A) and Frame them (Ctrl+G) into a scrim with its own fill, padding, corners and border. A gap setting snaps blocks one, two or three grid steps apart. Convert to background draws the scrims as one page background image.
+- **Stencil writes the files itself** when the new setting "Let Stencil write report files" is on (off by default): Convert to visuals and Convert to background add their files after a card that lists them. Changed files are copied to the mod's storage folder first and written only if Power BI has not saved them since. With the setting off, Stencil copies the PowerShell script as before.
+- **Scrims after the build:** a scrim that no longer fits its visuals is outlined on the page with how far it is off. Refit scrims fits them all; Edit scrims moves or resizes any scrim on the page and writes the background image again. Unsaved changes are saved first.
+- **Interactions in the Selection pane:** with Edit interactions on, every row gets Filter, Highlight and None. A group row sets each visual in it, an All visuals row sets every shown visual, and Show hidden outlines hidden visuals on the page.
+- **Interactions on hidden visuals:** a hidden visual is set from its row, or from the icons on its outline, without unhiding it. It shows for about a second while its icon is pressed, then hides again.
+- **Fun and Sounds side menus:** "Did you know facts" puts a random Power BI fact in the publish dialog; Publish done plays a chime or a wah-wah when a publish ends; Refresh done plays a sound when a refresh finishes. Sounds stay off by default.
+
+### Changed
+
+- **Tools menu:** two columns under group headers (Plan, Layout, Check, While editing, Model view). Model check is a split row whose chevron opens its Show in and Hints options. Every row ends in the same slot, so shortcuts and pins line up.
+- Page switches are fast again with the mod loaded: six page switches took 7 to 9 s of style work before and 0.2 s now.
+- Changing one Windhawk setting changes only that setting. Before, any change reset every choice kept in Power BI, including the skin and pins.
+- With no skin, the menu, tooltips, toasts, panels and Help follow Power BI's Light and Dark modes through Power BI's own colors.
+- One keyboard focus ring for every control the mod adds, copied from Power BI's.
+- "Keep this view light" is now "Power BI's own look".
+- A fault in the mod is caught and logged instead of raising Power BI's error dialog.
+- Check badges show severity by color and words, without the F, T and C tool letters; focus-mode dots keep the letter.
+- Tips and cards stay on screen: they open where they fit and scroll when they do not.
+- Shorter, plainer text in menus, cards, tips and help.
+- Text on the skin's accent color is black or white, whichever contrasts.
+- Pop-ups no longer close on the mod's own scripted events or when the pointer leaves the window.
+- Interactions reads Power BI's icons in any display language.
+- The release ships one readable mod file; the minified copy is gone.
+- A blocks page that was removed keeps its blocks in a trash, with Restore in Stencil's Build menu. Nothing is deleted automatically.
+- Convert on a page that is not saved yet waits for the save instead of failing.
+
+### Fixed
+
+- Office icons keep their own colors under a skin. In Dark mode, Blue Hills drew the Power Automate icon in a pale tint (2.35:1); it now shows Power BI's blue.
+- Stronghold's Minimize button reads clearly (2.48:1 before).
+- Overlays, rails, the dock and pinned cards hide while the File menu is open.
+- Arrange could leave a table halfway with Model check on; each step now waits for its frame and a second pass fixes any table not in place.
+- Visuals inside groups pair with their saved files at every zoom.
+- Table view: the key mark and count badge line up with the filter button, and the findings strip sits in the status bar.
+- Stencil's strip no longer greys the page behind the template gallery.
+- Visuals inside groups read exactly where Power BI draws them, at every zoom.
+- Badge cards survive Power BI redrawing the visual under them.
+- Phosphor Terminal skin: "Require single selection" stays on one line in filter cards.
+
 ## 1.2.2
 
 Answers the two functionality notes in the Windhawk catalog's review of 1.2.1.

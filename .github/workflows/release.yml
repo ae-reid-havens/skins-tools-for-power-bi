@@ -2,9 +2,10 @@
 # Release: publish the built Windhawk mod as a GitHub release.
 #
 # On a tag push `vX.Y.Z`: check that mod/pbid-tweaks.wh.cpp says the same
-# version, lint both mod files the way Windhawk reads them, take the notes
-# from the matching CHANGELOG.md section, and create the release with both
-# mod files attached. A release that exists already is left alone, so a
+# version, lint the mod file the way Windhawk reads it, take the notes
+# from the matching CHANGELOG.md section, and create the release with the
+# mod file attached (releases from 1.5.0 ship one readable file; earlier
+# ones also carried a minified copy). A release that exists already is left alone, so a
 # re-run is safe.
 #
 # workflow_dispatch is the dry run: the same checks on whatever ref is
@@ -80,7 +81,7 @@ jobs:
         run: |
           set -euo pipefail
           want="${TAG#v}"
-          for f in mod/pbid-tweaks.wh.cpp mod/pbid-tweaks.min.wh.cpp; do
+          for f in mod/pbid-tweaks.wh.cpp; do
             if [ ! -f "$f" ]; then
               echo "::error file=$f::missing. Run scripts/publish-public.mjs in the source repo to build the mod into mod/, then commit it."
               exit 1
@@ -97,7 +98,7 @@ jobs:
         run: |
           set -euo pipefail
           fail=0
-          for f in mod/pbid-tweaks.wh.cpp mod/pbid-tweaks.min.wh.cpp; do
+          for f in mod/pbid-tweaks.wh.cpp; do
             if [ "$(head -c 3 "$f" | od -An -tx1 | tr -d ' \n')" = "efbbbf" ]; then
               echo "::error file=$f,line=1::the file starts with a byte-order mark; Windhawk wants plain UTF-8."
               fail=1
@@ -156,7 +157,7 @@ jobs:
             echo "::notice::a release for $TAG exists already; nothing created."
             echo "RELEASE_RESULT=exists" >> "$GITHUB_ENV"
           else
-            gh release create "$TAG" --verify-tag --title "Skins & Tools for Power BI $TAG" --notes-file notes.md mod/pbid-tweaks.wh.cpp mod/pbid-tweaks.min.wh.cpp
+            gh release create "$TAG" --verify-tag --title "Skins & Tools for Power BI $TAG" --notes-file notes.md mod/pbid-tweaks.wh.cpp
             echo "RELEASE_RESULT=created" >> "$GITHUB_ENV"
           fi
 
@@ -168,7 +169,7 @@ jobs:
           set -euo pipefail
           tag="${TAG:-(not decided)}"
           case "$JOB_STATUS:${DRY_RUN:-}:${RELEASE_RESULT:-}" in
-            *:false:created) result="Release $tag created with mod/pbid-tweaks.wh.cpp and mod/pbid-tweaks.min.wh.cpp attached." ;;
+            *:false:created) result="Release $tag created with mod/pbid-tweaks.wh.cpp attached." ;;
             *:false:exists) result="A release for $tag exists already; nothing changed." ;;
             success:true:*) result="Dry run: every check passed and nothing was published. Push the v* tag, or run this on it, to publish." ;;
             *) result="Not published: a step failed or the run was cancelled. See the log." ;;
