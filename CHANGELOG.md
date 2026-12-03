@@ -1,5 +1,33 @@
 # Changelog
 
+## 1.7.0
+
+Table layout for placing tables by hand, and a rebuilt Arrange.
+
+### Added
+
+- **Table layout (in Model view, on by default):** what the diagram lacks for placing tables by hand. Drag on the empty diagram to box select; Shift adds and Ctrl switches tables in or out. Arrow keys nudge 1 unit and Ctrl+Arrow 10. Red smart guides show where a table's edges or center line up with another's. Snap steps a table along a 10 or 20 unit grid as you move or resize it, live, and Alt moves freely. A dot grid appears while you drag or resize, and **Show grid** keeps it on. Panning moves to Space+drag and the middle mouse button.
+- **Position and size card:** in Power BI's Properties pane whenever tables are selected. X, Y, W and H apply to every selected table. Align left, center, right, top, middle or bottom; Distribute across or down by an exact gap you type, or evenly with the gap empty; Same width and Same height.
+- **Arrange, Top to bottom and Right to left:** two more styles beside AE middle-out, Star and Left to right.
+- **Arrange, Apply:** one step moves every table into place; Put back still returns them.
+- **Arrange, Fit to screen:** a checkbox on the Arrange tab, off by default. On a model of 20 tables or more it folds long columns so the layout comes out close to the diagram's shape.
+- **Arrange, measures column and a grid for lone tables:** in every style, measures tables sit in a column of their own and tables with no relationships in a square grid beside it.
+- **Arrange, Align tables:** AE middle-out only, on by default. Each column packs its tables level with the tables they link to.
+- **Arrange, Card size:** Keep, Same height or Fit columns, for the tables after they are placed.
+
+### Changed
+
+- **A tool that is on is lit like Power BI's own buttons.** This replaces 1.6.0's quiet tile: the rail icon takes the selected color, flat, with no box or ring.
+- **Rail icons are centered** in their buttons in every skin (they sat 0.6 px right and 1.5 px low).
+- **AE middle-out has its own layout:** the facts in one column, the calendar stacked above them, and a table linked only to a calendar beside it. A calendar may look up a table, and a one to one extension sits one level farther out.
+- **Star is offered for models of 3 facts or fewer.** On a bigger model its chip is grayed out with a tooltip, and AE middle-out lays the model out.
+- Help and the README describe Table layout and the new Arrange options.
+
+### Fixed
+
+- Arrange no longer spreads AE middle-out's tables far apart, and no longer leaves the tables with no relationships in one row along the bottom.
+- A measures table is recognized only when it has measures and at most one visible column, so a field parameter table goes to the grid.
+
 ## 1.6.0
 
 Everything since 1.2.2. Versions 1.3 to 1.5 were built but not released on their own, so their changes are listed here.

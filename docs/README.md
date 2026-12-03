@@ -22,7 +22,8 @@ One page per tool, plus a reference page.
 - [Bookmarks (Ctrl+Alt+B)](tools/bookmarks.md): An inspector inside the Bookmarks pane.
 - [Page list (Ctrl+Alt+P)](tools/page-list.md): A searchable list of pages.
 - [Interactions (Ctrl+Alt+I, on by default)](tools/interactions.md): Colors every Edit interactions icon and sets them in one click.
-- [Model view: notes, Trace and Arrange (Ctrl+Alt+N, Ctrl+Alt+O)](tools/model-view.md): Notes, Trace and Arrange on the model diagram.
+- [Model view: notes, Trace and Arrange (Ctrl+Alt+N, Ctrl+Alt+O)](tools/model-view.md): Notes, Trace and Arrange (five layout styles, Fit to screen) on the model diagram.
+- [Table layout (Model view, on by default)](tools/table-layout.md): Box select, nudge, smart guides, snap to a dot grid, and a Position and size card that aligns, distributes and sizes tables.
 - [Badges and the dock](tools/badges-and-dock.md): How the check tools share badges and the dock.
 
 ## Reference

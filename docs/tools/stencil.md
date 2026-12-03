@@ -2,11 +2,11 @@
 
 # Stencil (Ctrl+Alt+S)
 
-![Stencil](../../media/stencil-v1.webp)
+<p align="center"><img src="../../media/stencil-v1.webp" alt="Stencil" width="800"></p>
 
 *Drawing a page layout as blocks before building it.*
 
-![Stencil templates and scrims](../../media/stencil-templates-v1.webp)
+<p align="center"><img src="../../media/stencil-templates-v1.webp" alt="Stencil templates and scrims" width="800"></p>
 
 *Starting a page from a template with scrims, then framing two blocks in a scrim of their own.*
 

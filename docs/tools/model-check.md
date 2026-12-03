@@ -2,7 +2,7 @@
 
 # Model check (Ctrl+Alt+M)
 
-![Model check](../../media/model-check-v1.webp)
+<p align="center"><img src="../../media/model-check-v1.webp" alt="Model check" width="800"></p>
 
 *Badges on the Data pane rows, a finding's card, and the Rules card.*
 

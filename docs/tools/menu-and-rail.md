@@ -2,7 +2,7 @@
 
 # The menu and the view rail
 
-![The tools menu](../../media/menu-v2.webp)
+<p align="center"><img src="../../media/menu-v2.webp" alt="The tools menu" width="800"></p>
 
 *The menu from the status bar chip: tools grouped by job, then skins, extras and help.*
 
@@ -10,7 +10,7 @@ Press **Ctrl+Alt+K**, click the chip on the status bar, or click the **Tools** b
 of Power BI's left view rail. The tools come first, two to a row under a header per job; rest the
 pointer on any item for what it does.
 
-![The view rail](../../media/view-rail-v1.webp)
+<p align="center"><img src="../../media/view-rail-v1.webp" alt="The view rail" width="800"></p>
 
 *Pinned tools at the bottom of the view rail: a tooltip, a click to turn Layout QA on, then the
 Tools button.*

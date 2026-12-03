@@ -2,7 +2,7 @@
 
 # Colors (Ctrl+Alt+L, or Ctrl+Alt+A)
 
-![Colors](../../media/colors-v1.webp)
+<p align="center"><img src="../../media/colors-v1.webp" alt="Colors" width="800"></p>
 
 *Text that is hard to read and colors off the palette, numbered and outlined on the page.*
 

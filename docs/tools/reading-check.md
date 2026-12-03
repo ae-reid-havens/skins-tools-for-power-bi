@@ -2,7 +2,7 @@
 
 # Reading check (Ctrl+Alt+R)
 
-![Reading check](../../media/reading-check-v1.webp)
+<p align="center"><img src="../../media/reading-check-v1.webp" alt="Reading check" width="800"></p>
 
 *Visuals that another visual overlaps, and header icons that differ from the defaults.*
 

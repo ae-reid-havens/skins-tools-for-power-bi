@@ -2,7 +2,7 @@
 
 # Bookmarks (Ctrl+Alt+B)
 
-![Bookmarks](../../media/bookmarks-v1.webp)
+<p align="center"><img src="../../media/bookmarks-v1.webp" alt="Bookmarks" width="800"></p>
 
 *The inspector inside Power BI's Bookmarks pane: a breakdown, the outlines on the page, then
 search.*

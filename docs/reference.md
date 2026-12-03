@@ -28,6 +28,9 @@
 | Ctrl+Alt+P | Page list |
 | Ctrl+Alt+N | Annotate (in Model view) |
 | Ctrl+Alt+O | Arrange (in Model view) |
+| Arrow / Ctrl+Arrow | Nudge the selected tables 1 or 10 units (Model view, Table layout) |
+| Space+drag or middle button | Pan the diagram (Model view, Table layout) |
+| Alt while dragging | Move or resize a table freely, without snap (Model view, Table layout) |
 | Alt+Shift+Up / Down | Move the focused pinned tool on the view rail |
 | Ctrl+Alt+I | Interactions |
 | Ctrl+Alt+C | Confetti |
