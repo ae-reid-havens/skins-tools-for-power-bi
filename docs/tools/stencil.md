@@ -2,11 +2,11 @@
 
 # Stencil (Ctrl+Alt+S)
 
-<p align="center"><img src="../../media/stencil-v1.webp" alt="Stencil" width="800"></p>
+<p align="center"><img src="../../media/stencil-v3.webp" alt="Stencil" width="800"></p>
 
 *Drawing a page layout as blocks before building it.*
 
-<p align="center"><img src="../../media/stencil-templates-v1.webp" alt="Stencil templates and scrims" width="800"></p>
+<p align="center"><img src="../../media/stencil-templates-v3.webp" alt="Stencil templates and scrims" width="800"></p>
 
 *Starting a page from a template with scrims, then framing two blocks in a scrim of their own.*
 
@@ -27,7 +27,8 @@ three grid steps apart. Scrims are drawn as one page background image.
 
 **Convert to visuals** turns the blocks into real visuals with no fields, titled with their
 labels, in the report project folder. With **Let Stencil write report files** on (off by default),
-Stencil adds the files itself after a card that lists them. With it off, Stencil copies a
+Stencil adds the files itself, after you allow it once for the report and click Add to report on a
+card that lists every file by its path. With it off, Stencil copies a
 PowerShell script that writes the same files (new files only): save the report, paste the script
 into PowerShell, then click **Apply external changes** in the bar Power BI shows. Convert never
 overwrites a visual file that exists. **Copy page into stencil** turns the page's visuals (and
@@ -36,7 +37,9 @@ size, ready for Figma.
 
 After the build, a scrim that no longer fits its visuals is outlined on the page. **Refit scrims**
 fits them all, and **Edit scrims** moves or resizes any scrim on the page. Both write the
-background image again (with the setting on).
+background image again (with the setting on) after the same allow and a card that names the image
+file. When the report may hold changes not saved yet, the card's button reads **Save and
+continue**: it saves the whole report, then writes. **Cancel** saves and writes nothing.
 
 When you remove a blocks page, its blocks go to a trash. **Restore** in the Build menu brings them
 back. Nothing is deleted automatically.

@@ -2,7 +2,7 @@
 
 # Color vision (Ctrl+Alt+V)
 
-<p align="center"><img src="../../media/color-vision-v1.webp" alt="Color vision" width="800"></p>
+<p align="center"><img src="../../media/color-vision-v3.webp" alt="Color vision" width="800"></p>
 
 *Badges on the visuals whose colors merge, then the page simulated for each type.*
 

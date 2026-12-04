@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/banner-dark-v1.png">
-    <img src="media/banner-light-v1.png" alt="Skins & Tools for Power BI: a Windhawk mod with 13 skins for Power BI Desktop and checks for report authors" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="media/banner-dark-v2.png">
+    <img src="media/banner-light-v2.png" alt="Skins & Tools for Power BI: a Windhawk mod with 13 skins for Power BI Desktop and checks for report authors" width="100%">
   </picture>
 </p>
 
@@ -16,7 +16,7 @@
 
 <p align="center"><b>Make Power BI Desktop look the way you want, and catch layout and design problems before your users do.</b></p>
 
-<p align="center"><img src="media/skin-tools-v1.webp" alt="Layout QA and Colors staying on while the skin changes"></p>
+<p align="center"><img src="media/skin-tools-v3.webp" alt="Layout QA and Colors staying on while the skin changes"></p>
 
 <p align="center"><sub>Layout QA and Colors stay on while the skin changes.</sub></p>
 
@@ -38,68 +38,60 @@ Grouped the way the menu groups them. Each picture opens a page with everything 
 
 <table>
 <tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/skins.md"><img src="media/skins-v1-thumb-v2.webp" width="100%" alt="Skins"></a></td>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/menu-and-rail.md"><img src="media/view-rail-v1-thumb-v2.webp" width="100%" alt="Menu and view rail"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/skins.md"><img src="media/skins-v3-thumb-v3.webp" width="100%" alt="Skins"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/menu-and-rail.md"><img src="media/view-rail-v3-thumb-v3.webp" width="100%" alt="Menu and view rail"></a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><sub>LOOK</sub><br><b><a href="docs/tools/skins.md">Skins</a></b><br>13 skins for the title bar, ribbon, panes, page tabs and every view. Your report keeps its own theme.</td>
 <td width="50%" valign="top"><sub>LOOK</sub><br><b><a href="docs/tools/menu-and-rail.md">Menu and view rail</a></b><br>Every tool in one menu, and your pinned tools at the bottom of Power BI's view rail.</td>
 </tr>
 <tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/stencil.md"><img src="media/stencil-v1-thumb-v2.webp" width="100%" alt="Stencil"></a></td>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/layout-qa.md"><img src="media/layout-qa-v1-thumb-v2.webp" width="100%" alt="Layout QA"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/stencil.md"><img src="media/stencil-v3-thumb-v3.webp" width="100%" alt="Stencil"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/layout-qa.md"><img src="media/layout-qa-v3-thumb-v3.webp" width="100%" alt="Layout QA"></a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><sub>PLAN</sub><br><b><a href="docs/tools/stencil.md">Stencil</a></b><br>Block out a page on the grid from templates, then turn the blocks into visuals or a background.</td>
 <td width="50%" valign="top"><sub>LAYOUT</sub><br><b><a href="docs/tools/layout-qa.md">Layout QA</a></b><br>A grid and a label on every visual, with edges and gaps a few pixels off marked. Fix moves them into line.</td>
 </tr>
 <tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/filter-map.md"><img src="media/filter-map-v1-thumb-v2.webp" width="100%" alt="Filter map"></a></td>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/theme-check.md"><img src="media/theme-check-v1-thumb-v2.webp" width="100%" alt="Theme check"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/filter-map.md"><img src="media/filter-map-v3-thumb-v3.webp" width="100%" alt="Filter map"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/theme-check.md"><img src="media/theme-check-v3-thumb-v3.webp" width="100%" alt="Theme check"></a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><sub>CHECK</sub><br><b><a href="docs/tools/filter-map.md">Filter map</a></b><br>Which filters reach which visual, with hide, show, lock and unlock for many at once.</td>
 <td width="50%" valign="top"><sub>CHECK</sub><br><b><a href="docs/tools/theme-check.md">Theme check</a></b><br>Visuals formatted away from the report theme, and what the theme would have set.</td>
 </tr>
 <tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/colors.md"><img src="media/colors-v1-thumb-v2.webp" width="100%" alt="Colors"></a></td>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/color-vision.md"><img src="media/color-vision-v1-thumb-v2.webp" width="100%" alt="Color vision"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/colors.md"><img src="media/colors-v3-thumb-v3.webp" width="100%" alt="Colors"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/color-vision.md"><img src="media/color-vision-v3-thumb-v3.webp" width="100%" alt="Color vision"></a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><sub>CHECK</sub><br><b><a href="docs/tools/colors.md">Colors</a></b><br>Colors off your palette and text below accessible contrast, on every visual.</td>
 <td width="50%" valign="top"><sub>CHECK</sub><br><b><a href="docs/tools/color-vision.md">Color vision</a></b><br>Series colors that merge for readers with a color vision deficiency, with safer ones to copy.</td>
 </tr>
 <tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/reading-check.md"><img src="media/reading-check-v1-thumb-v2.webp" width="100%" alt="Reading check"></a></td>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/bookmarks.md"><img src="media/bookmarks-v1-thumb-v2.webp" width="100%" alt="Bookmarks"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/reading-check.md"><img src="media/reading-check-v3-thumb-v3.webp" width="100%" alt="Reading check"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/bookmarks.md"><img src="media/bookmarks-v3-thumb-v3.webp" width="100%" alt="Bookmarks"></a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><sub>CHECK</sub><br><b><a href="docs/tools/reading-check.md">Reading check</a></b><br>Overlapping visuals without Maintain layer order, and header icons against your defaults.</td>
 <td width="50%" valign="top"><sub>CHECK</sub><br><b><a href="docs/tools/bookmarks.md">Bookmarks</a></b><br>What each bookmark sets, inside Power BI's own Bookmarks pane, outlined on the page.</td>
 </tr>
 <tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/model-check.md"><img src="media/model-check-v1-thumb-v2.webp" width="100%" alt="Model check"></a></td>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/interactions.md"><img src="media/interactions-pane-v1-thumb-v2.webp" width="100%" alt="Interactions"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/interactions.md"><img src="media/interactions-pane-v3-thumb-v3.webp" width="100%" alt="Interactions"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/model-view.md"><img src="media/model-notes-v3-thumb-v3.webp" width="100%" alt="Model view"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><sub>CHECK</sub><br><b><a href="docs/tools/model-check.md">Model check</a></b><br>Tabular Editor's Best Practice Analyzer rules on your model, with a fix to copy into Tabular Editor.</td>
 <td width="50%" valign="top"><sub>WHILE EDITING</sub><br><b><a href="docs/tools/interactions.md">Interactions</a></b><br>Filter, Highlight and None for every visual from the Selection pane, hidden ones included.</td>
-</tr>
-<tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/model-view.md"><img src="media/model-notes-v1-thumb-v2.webp" width="100%" alt="Model view"></a></td>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/table-layout.md"><img src="media/table-layout-v1-thumb-v2.webp" width="100%" alt="Table layout"></a></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><sub>MODEL VIEW</sub><br><b><a href="docs/tools/model-view.md">Notes, Trace and Arrange</a></b><br>Notes and shapes on the diagram, the route between two tables, and the tables laid out in one of five styles.</td>
+</tr>
+<tr>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/table-layout.md"><img src="media/table-layout-v3-thumb-v3.webp" width="100%" alt="Table layout"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/badges-and-dock.md"><img src="media/focus-dock-v3-thumb-v3.webp" width="100%" alt="Badges and the dock"></a></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><sub>MODEL VIEW</sub><br><b><a href="docs/tools/table-layout.md">Table layout</a></b><br>Box select, nudge, smart guides and snap to a dot grid, then align, distribute and size tables.</td>
-</tr>
-<tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/badges-and-dock.md"><img src="media/focus-dock-v1-thumb-v2.webp" width="100%" alt="Badges and the dock"></a></td>
-<td width="50%"></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><sub>EVERY CHECK</sub><br><b><a href="docs/tools/badges-and-dock.md">Badges and the dock</a></b><br>One row of badges per visual, and a tab per tool when several checks are on.</td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -116,4 +108,4 @@ Also: a searchable [page list](docs/tools/page-list.md) on the page arrows (Ctrl
 
 CC BY-ND 4.0 from version 1.0.1, see [LICENSE](LICENSE). Use it, at work too, and share unchanged copies, as long as you credit Reid Havens and link the license. Modified or rebranded versions may not be shared. Version 1.0.0 was released under the MIT License.
 
-The skin names and the "Skins & Tools for Power BI" name belong to this project. Power BI is a trademark of Microsoft; this project is not affiliated with or endorsed by Microsoft. The author of this mod is a Tabular Editor partner.
+The skin names and the "Skins & Tools for Power BI" name belong to this project. Power BI is a trademark of Microsoft; this project is not affiliated with or endorsed by Microsoft.

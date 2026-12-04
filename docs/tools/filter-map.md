@@ -2,7 +2,7 @@
 
 # Filter map (Ctrl+Alt+F)
 
-<p align="center"><img src="../../media/filter-map-v1.webp" alt="Filter map" width="800"></p>
+<p align="center"><img src="../../media/filter-map-v3.webp" alt="Filter map" width="800"></p>
 
 *Each visual's filters by level, with the list on hover.*
 

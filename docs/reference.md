@@ -22,7 +22,6 @@
 | Ctrl+Alt+T | Theme check |
 | Ctrl+Alt+L or Ctrl+Alt+A | Colors |
 | Ctrl+Alt+R | Reading check |
-| Ctrl+Alt+M | Model check |
 | Ctrl+Alt+V | Color vision |
 | Ctrl+Alt+B | Bookmarks |
 | Ctrl+Alt+P | Page list |
@@ -73,9 +72,8 @@ change; then the settings apply.
 | Skin change notes | A few notes in the skin's style when you pick a skin (off by default) |
 | Sound file for Refresh done | Full path to an .mp3, .wav, .ogg or .m4a under 2 MB, played when a refresh finishes (turn on Refresh done under Sounds in the menu); empty uses the skin's notes |
 | Report project folder (optional) | Leave empty; the mod finds the open report. Only for a window where no .pbip was opened or saved; names the .Report folder (or .pbip file) to read instead |
-| Model check | Reads the report's semantic model files (beside its .Report folder) and turns on Model check (Ctrl+Alt+M). When off, the model is never read (off by default) |
-| Read my Tabular Editor Best Practice rules | Model check also uses your Tabular Editor BPARules.json files (C:\ProgramData\TabularEditor and TabularEditor3, then %LOCALAPPDATA%\TabularEditor and TabularEditor3). Rules stored in the model win. Read when Power BI starts and when the settings are saved, never written (off by default) |
-| Let Stencil write report files | Off by default. When on, Stencil's Convert to visuals and Convert to background add their files to the open report's project folder after a card that lists them, Refit scrims and Edit scrims rewrite the background image, and Model view notes are saved in `<report>.model-notes.json` beside the .pbip. Never replaces a visual or deletes a file |
+| Read the semantic model files | Reads the report's semantic model files (beside its .Report folder) so Arrange tables can place the marked date tables and the measure tables. Read-only. When off, the model is never read (off by default) |
+| Let Stencil write report files | Off by default. When on, Stencil's Convert to visuals and Convert to background add their files to the open report's project folder, Refit scrims and Edit scrims rewrite the background image, and Layout QA's Fix moves visuals in their `visual.json` files, each after you allow it once for the report and click the button on a card that lists every file. No tool saves the report unless you click Save and continue or Save and apply on that card. Model view notes are saved in `<report>.model-notes.json` beside the .pbip. Changed files are copied to the mod's storage folder first (machine-wide; copies kept 7 days, the newest 20 always stay). Never replaces a visual or deletes a file in the report |
 | Visual count in the status bar | The page's visual count on the status bar chip |
 | Hidden surprises | An Easter egg and the Begin menu of Classic's Power BI 95 style. Off removes both |
 | Keep the report's Filters pane colors | Shows the report's own Filters pane formatting instead of the skin's colors; turn on while designing it |
@@ -91,37 +89,51 @@ change; then the settings apply.
   JSON files (every `.json` under its `.Report` folder's `definition` and `StaticResources`
   folders), with no setting. It reads the `.pbip` Power BI started with, then any `.pbip` it opens
   or saves (File > Open, Recent, Save As), and again after each save. To find that report it
-  watches the names of files Power BI opens and saves; it reads nothing else. With the **Model
-  check** setting on (off by default) it also reads the semantic model files, only from the
-  `.SemanticModel` folder that the report's `definition.pbir` names (every `.tmdl` under its
-  `definition` folder except cultures, or `model.bim`). **Read my Tabular Editor Best Practice
-  rules** (off by default) reads `BPARules.json` in `C:\ProgramData\TabularEditor`,
-  `C:\ProgramData\TabularEditor3`, `%LOCALAPPDATA%\TabularEditor` and
-  `%LOCALAPPDATA%\TabularEditor3`, when Power BI starts and when the settings are saved. **Report
+  watches the names of files Power BI opens and saves; it reads nothing else. With the **Read the
+  semantic model files** setting on (off by default) it also reads the semantic model files, only
+  from the `.SemanticModel` folder that the report's `definition.pbir` names (every `.tmdl` under
+  its `definition` folder except cultures, or `model.bim`). **Report
   project folder** is only a fallback for a window where no `.pbip` was seen. **Sound file for
   Refresh done** reads that one file when Power BI starts and when the settings are saved. The
   mod also reads the Model view notes file beside the `.pbip` when there is one. Apart from
-  Stencil's Add to report, its scrim edits, Layout QA's Fix and that notes file, the mod writes
-  no files. Model
+  Stencil's Add to report, its scrim edits, Layout QA's Fix and that notes file (and the copies
+  they keep in the mod's storage folder, below), the mod writes no files. Model
   check never changes the model.
 - **Model view notes** are written, with **Let Stencil write report files** on, only to
   `<report>.model-notes.json` in the report folder's own parent folder (next to the `.pbip`). The
-  file is added once, then changed only if nobody changed it since, with a copy kept in the mod's
-  storage folder first. It is never written with other files.
-- **Stencil's Add to report** writes only with **Let Stencil write report files** on (off by
-  default), only after you allow it once for each report and click Add to report on a card that
-  lists the files, and only inside the open report's own `.Report` folder (never the **Report
+  file is added once, then changed only if nobody changed it since, and never written with other
+  files. A copy goes to the mod's storage folder first only when the file changed since the mod
+  last wrote it (copies are kept 7 days; the newest 20 always stay).
+- **Stencil's writes** (Convert to visuals, Convert to background, Refit scrims and Edit scrims'
+  Save background) happen only with **Let Stencil write report files** on (off by default), only
+  after you allow it once for each report and click the button on a card that lists every file by
+  its path, and only inside the open report's own `.Report` folder (never the **Report
   project folder** setting's). The page never sends anything: while the setting is on, the mod
   asks each Power BI view about once a second whether a request is waiting, and writes it on its
   own thread. It may add new `visual.json` files, a new page's `page.json` and one
   `StencilFrames_*.svg` background image, and change `definition\report.json`,
   `definition\pages\pages.json` (only to add a new page) and one `page.json`. A new file never
-  replaces one. A changed file is copied to the mod's storage folder first and is written only if
+  replaces one. A changed file is copied to the mod's storage folder first (kept 7 days, see below) and is written only if
   Power BI has not saved it since. Every folder written into must lead (through junctions and
-  links) to a folder inside the report. Nothing is ever deleted, except what the same request
-  wrote when it fails part way. Refit scrims and Edit scrims change only that page's
-  `StencilFrames_*.svg`, under the same rules. Power BI shows the changes after you click **Apply
+  links) to a folder inside the report. Nothing in the report is ever deleted, except what the
+  same request wrote when it fails part way. Refit scrims and Edit scrims change only that page's
+  `StencilFrames_*.svg`, under the same rules. When the report may hold changes not saved yet,
+  their card says so and its button reads **Save and continue**: it saves the whole report (every
+  change, not only this one), then writes. **Cancel** saves and writes nothing. Convert instead
+  waits until you save the report yourself. Power BI shows the changes after you click **Apply
   external changes**.
+- **Layout QA's Fix** writes, with the same setting on and your allow once for the report, only
+  after you click **Apply to report files** (or **Save and apply**, which saves the whole report
+  first) on its card, whose rows name each `visual.json` by its path. It changes only the x, y,
+  width and height numbers of each visual's position, with a copy kept first (7 days; the newest
+  20 always stay).
+- **Copies in the mod's storage folder:** each write keeps its copies in one
+  `backups\<date-time>-<id>` folder in Windhawk's storage for this mod, which is machine-wide
+  (under `%ProgramData%\Windhawk` in a regular install). Copies are kept 7 days (100 folders at
+  most), and the newest 20 always stay. The mod deletes only its own old copy folders there; a
+  folder whose name it did not make, a link, or a folder holding a link is never touched. When a
+  write fails part way and something could not be put back, its folder is renamed `<name>-kept`
+  (or, if it cannot be renamed, marked with a `KEEP.txt` inside) and kept until you remove it.
 - **Stencil's Build script** (when that setting is off) copies a PowerShell script to the
   clipboard and changes nothing by itself. Only when you run it does it write into the report
   project folder. Each existing file it changes is first copied to a `.stencil-backup` folder
@@ -144,7 +156,7 @@ change; then the settings apply.
   settings changes only that choice. Disabling the
   mod takes the skins and tools out of the open window and leaves all three keys for next time.
 - **Clipboard:** the mod writes to it only when you click a copy action (a Layout QA label, a
-  color swatch, Copy build script, Copy as SVG, Copy fix in Model check) and never reads it.
+  color swatch, Copy build script, Copy as SVG) and never reads it.
 
 ## Privacy
 

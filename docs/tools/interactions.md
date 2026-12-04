@@ -2,11 +2,11 @@
 
 # Interactions (Ctrl+Alt+I, on by default)
 
-<p align="center"><img src="../../media/interactions-v1.webp" alt="Interactions" width="800"></p>
+<p align="center"><img src="../../media/interactions-v3.webp" alt="Interactions" width="800"></p>
 
 *Edit interactions with every icon colored and the bar above the selected visual.*
 
-<p align="center"><img src="../../media/interactions-pane-v1.webp" alt="Interactions in the Selection pane" width="800"></p>
+<p align="center"><img src="../../media/interactions-pane-v3.webp" alt="Interactions in the Selection pane" width="800"></p>
 
 *The Selection pane's buttons: a visual, a group and a hidden card set from their rows, then the hidden card's outline.*
 

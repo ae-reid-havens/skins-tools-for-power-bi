@@ -2,7 +2,7 @@
 
 # Skins
 
-<p align="center"><img src="../../media/skins-v1.webp" alt="The 13 skins, one after another" width="800"></p>
+<p align="center"><img src="../../media/skins-v3.webp" alt="The 13 skins, one after another" width="800"></p>
 
 *Picking a skin from the Skins group on the View ribbon.*
 

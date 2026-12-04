@@ -18,7 +18,6 @@ One page per tool, plus a reference page.
 - [Colors (Ctrl+Alt+L, or Ctrl+Alt+A)](tools/colors.md): Flags text that is hard to read and colors off the palette.
 - [Color vision (Ctrl+Alt+V)](tools/color-vision.md): Shows which colors merge for each type of color vision deficiency.
 - [Reading check (Ctrl+Alt+R)](tools/reading-check.md): Finds overlapped visuals and header icons that differ from the defaults.
-- [Model check (Ctrl+Alt+M)](tools/model-check.md): Best practice rules for the semantic model, shown as badges.
 - [Bookmarks (Ctrl+Alt+B)](tools/bookmarks.md): An inspector inside the Bookmarks pane.
 - [Page list (Ctrl+Alt+P)](tools/page-list.md): A searchable list of pages.
 - [Interactions (Ctrl+Alt+I, on by default)](tools/interactions.md): Colors every Edit interactions icon and sets them in one click.

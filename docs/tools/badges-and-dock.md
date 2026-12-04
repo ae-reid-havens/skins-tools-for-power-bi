@@ -2,7 +2,7 @@
 
 # Badges and the dock
 
-<p align="center"><img src="../../media/focus-dock-v1.webp" alt="Badges and the dock" width="800"></p>
+<p align="center"><img src="../../media/focus-dock-v3.webp" alt="Badges and the dock" width="800"></p>
 
 *Several check tools on at once: one tab per tool in the dock, and the other tools' badges shrunk
 to dots.*

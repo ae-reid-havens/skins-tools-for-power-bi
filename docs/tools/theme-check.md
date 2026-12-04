@@ -2,7 +2,7 @@
 
 # Theme check (Ctrl+Alt+T)
 
-<p align="center"><img src="../../media/theme-check-v1.webp" alt="Theme check" width="800"></p>
+<p align="center"><img src="../../media/theme-check-v3.webp" alt="Theme check" width="800"></p>
 
 *Visuals whose formatting differs from the report theme.*
 

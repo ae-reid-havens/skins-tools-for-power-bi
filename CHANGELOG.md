@@ -1,5 +1,35 @@
 # Changelog
 
+## 1.7.1
+
+Writes ask before they save, list every file, and the copies they keep no longer pile up.
+
+### Changed
+
+- **No tool saves the report on its own.** Refit scrims, Edit scrims' Save background and Layout QA's Fix used to press Power BI's Save when the report might hold unsaved changes. Now their card says so, and the button reads **Save and continue** (Layout QA: **Save and apply**): it saves the whole report, every change and not only this one, then writes. **Cancel** saves and writes nothing. With "Let Stencil write report files" off, nothing is saved: the script is copied, with a reminder to save before you run it.
+- **Refit scrims and Edit scrims ask like Convert does.** The allow card the first time for a report, then a card that names the image file. The allow is shared by Convert, the scrims and Layout QA's Fix, and Fix asks for it too.
+- **Every write card lists every file** by its path in the report folder (changed files first, in a box that scrolls), where Convert's card counted visuals and images. Layout QA's Fix and Fix all name each `visual.json` by its full path.
+- Write cards open beside the button you clicked, or in the middle of the window when there is none, and no button takes the focus when one opens.
+- Convert still refuses while the report has unsaved changes ("Save the report first"), as before.
+- The README, the tool pages and the mod's page now say that a new Model view note records the name Power BI shows for your signed-in account and the date, saved with the notes.
+- README clips re-recorded in the AE skin at one 16:10 size, with 16:10 tiles.
+- The setting that reads the semantic model files is now named **Read the semantic model files** (off by default, as before); Arrange tables uses it to place the marked date tables and the measure tables.
+
+### Fixed
+
+- **Copies in the mod's storage folder are bounded.** Copies are kept 7 days (100 folders at most), and the newest 20 always stay; older ones are deleted when the mod starts reading the report and after each write. The mod deletes only its own copy folders, never through a link. Model view notes are copied only when the file changed since the mod last wrote it, not at every pause in typing. A write that fails part way and cannot put everything back keeps its copies in a folder ending in `-kept` (or marked with a `KEEP.txt` when it cannot be renamed), which is never deleted.
+- **Save and continue writes only once the save has landed.** If Power BI's save has not been read back within the wait, nothing is written and the toast says "The save has not finished"; a second try with still nothing saved goes ahead (Power BI writes nothing when there is nothing to save). A refusal right after the save is retried once, only for the same report and page, after a read of the files, with the file made again from that read.
+- **Keys in Edit scrims' write card stay with the card:** Esc closes the card (not the editor), and the arrows no longer nudge a scrim behind it. Closing the editor closes its card.
+- Layout QA's card shows the exact `visual.json` path Fix writes, also when a folder is named apart from the visual's name.
+- The mod deletes old copies through a held handle at each level, so a folder cannot be swapped for a link while it is being emptied, and it runs the start-up cleanup after the first read of the report.
+- **The Position and size card's tooltips say px,** matching the Gap (px), X (px), Y (px), W (px) and H (px) labels, as do help and the docs.
+- The README, the mod's readme and help describe what the write tools do, the allow, the cards and the copies.
+- The mod's source names the headers it uses (`<cwchar>`, `<cstdio>`, `<cstdlib>`).
+
+### Removed
+
+- Model check is withdrawn for now.
+
 ## 1.7.0
 
 Table layout for placing tables by hand, and a rebuilt Arrange.
@@ -41,8 +71,7 @@ Everything since 1.2.2. Versions 1.3 to 1.5 were built but not released on their
 - **Layout QA Fix:** writes a marked visual's suggested position into its own file (position and size only), with "Let Stencil write report files" on.
 - **Model view modes:** a View, Annotate and Arrange switch on the diagram. Arrange (Ctrl+Alt+O) lays the open layout's tables out in one of three styles by dragging them in Power BI, with Put back. Annotate (Ctrl+Alt+N) has a tool rail, an edit bar and a bottom panel; drawings can be selected, moved, resized, copied and nudged; Group starts from the tables you select.
 - **Trace:** click a start table and an end table to light up the shortest route over the layout's relationships, on Power BI's own lines. A shown trace is remembered per layout.
-- **Model check (Ctrl+Alt+M):** best practice rules for the report's semantic model, read from its saved files (TMDL or model.bim). It has 30 rules from Microsoft's BPARules.json, one of its own (a date/time column shown as a date can hold a time and miss its calendar table), rules stored in the model, and your Tabular Editor rules when "Read my Tabular Editor Best Practice rules" is on. Badges show on Data pane rows, Model view tables, fields and relationship lines, and Table view column headers; a key mark shows relationship columns. Each card has Copy fix (a C# script for Tabular Editor 2 or 3) and Open in Tabular Editor. Read-only, and the model is read only when the "Model check" setting is on (off by default).
-- **Tabular Editor hints:** a row over each table group in the Data pane, and chips for object-level security, partitions and incremental refresh, perspectives and translations, each with a card that says what Tabular Editor does with it. One switch hides them. Help has a "When Tabular Editor helps" tab.
+- Model check (since withdrawn).
 - **Reading check (Ctrl+Alt+R):** warns on every visual that another visual overlaps while Maintain layer order is off, and checks header icons against AE defaults or the report's theme. Two card buttons, "Turn header off" and "Turn on Maintain layer order", press Power BI's own Format pane switches.
 - **Model view notes (Ctrl+Alt+N, in Model view):** text, shapes and containers on the diagram, notes beside tables, and traces, in Annotate or from a right-click. Text and shapes are pinned to the nearest table and move with it. Notes are saved in `<report>.model-notes.json` beside the .pbip (with "Let Stencil write report files" on), so they travel with the project and Git, or kept on this PC. A file changed under your edits asks which notes to keep.
 - **Stencil templates:** a gallery of ten templates in three groups (Overview, Detail, Compare), each with or without scrims, plus your own and the older layouts.
@@ -55,7 +84,7 @@ Everything since 1.2.2. Versions 1.3 to 1.5 were built but not released on their
 
 ### Changed
 
-- **Tools menu:** two columns under group headers (Plan, Layout, Check, While editing, Model view). Model check is a split row whose chevron opens its Show in and Hints options. Every row ends in the same slot, so shortcuts and pins line up.
+- **Tools menu:** two columns under group headers (Plan, Layout, Check, While editing, Model view). Every row ends in the same slot, so shortcuts and pins line up.
 - Page switches are fast again with the mod loaded: six page switches took 7 to 9 s of style work before and 0.2 s now.
 - Changing one Windhawk setting changes only that setting. Before, any change reset every choice kept in Power BI, including the skin and pins.
 - With no skin, the menu, tooltips, toasts, panels and Help follow Power BI's Light and Dark modes through Power BI's own colors.
@@ -77,9 +106,8 @@ Everything since 1.2.2. Versions 1.3 to 1.5 were built but not released on their
 - Office icons keep their own colors under a skin. In Dark mode, Blue Hills drew the Power Automate icon in a pale tint (2.35:1); it now shows Power BI's blue.
 - Stronghold's Minimize button reads clearly (2.48:1 before).
 - Overlays, rails, the dock and pinned cards hide while the File menu is open.
-- Arrange could leave a table halfway with Model check on; each step now waits for its frame and a second pass fixes any table not in place.
+- Arrange could leave a table halfway with Model check (since withdrawn) on; each step now waits for its frame and a second pass fixes any table not in place.
 - Visuals inside groups pair with their saved files at every zoom.
-- Table view: the key mark and count badge line up with the filter button, and the findings strip sits in the status bar.
 - Stencil's strip no longer greys the page behind the template gallery.
 - Visuals inside groups read exactly where Power BI draws them, at every zoom.
 - Badge cards survive Power BI redrawing the visual under them.

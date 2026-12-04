@@ -2,7 +2,7 @@
 
 # Layout QA (Ctrl+Alt+G)
 
-<p align="center"><img src="../../media/layout-qa-v1.webp" alt="Layout QA" width="800"></p>
+<p align="center"><img src="../../media/layout-qa-v3.webp" alt="Layout QA" width="800"></p>
 
 *The grid, the labels and the red marks on a page with a few edges out of line.*
 
@@ -18,7 +18,9 @@ Format pane. Hover a visual for its distance to the nearest neighbor or the page
 direction, and the edges it shares with others.
 
 **Fix:** a card with a red or amber mark has a Fix button that moves the visual to its suggested
-position and size, written into that visual's own file (with **Let Stencil write report files** on;
-otherwise it copies the values). **Fix all on this page** does every safe fix in one write, after a
-card that lists each one. A fix that would run past the page edge or overlap another visual more is
+position and size, written into that visual's own file (with **Let Stencil write report files** on
+and your allow once for the report; otherwise it copies the values). The card names the file by its
+path, and its Apply button is the confirm step. When the report may hold changes not saved yet, the
+button reads **Save and apply**: it saves the whole report first. Nothing is saved otherwise. **Fix
+all on this page** does every safe fix in one write, after a card that lists each one with its file. A fix that would run past the page edge or overlap another visual more is
 never offered, and the card says why.
