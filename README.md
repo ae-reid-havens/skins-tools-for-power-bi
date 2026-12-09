@@ -34,7 +34,7 @@ The mod is on its way into Windhawk's catalog; once it is listed, you can instal
 
 ## What it adds
 
-Grouped the way the menu groups them. Each picture opens a page with everything about that tool.
+Grouped the way the menu groups them, with the four Model view tools together at the end ([overview](docs/tools/model-view.md)). Each picture opens a page with everything about that tool.
 
 <table>
 <tr>
@@ -79,19 +79,27 @@ Grouped the way the menu groups them. Each picture opens a page with everything 
 </tr>
 <tr>
 <td width="50%" valign="bottom" align="center"><a href="docs/tools/interactions.md"><img src="media/interactions-pane-v3-thumb-v3.webp" width="100%" alt="Interactions"></a></td>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/model-view.md"><img src="media/model-notes-v3-thumb-v3.webp" width="100%" alt="Model view"></a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><sub>WHILE EDITING</sub><br><b><a href="docs/tools/interactions.md">Interactions</a></b><br>Filter, Highlight and None for every visual from the Selection pane, hidden ones included.</td>
-<td width="50%" valign="top"><sub>MODEL VIEW</sub><br><b><a href="docs/tools/model-view.md">Notes, Trace and Arrange</a></b><br>Notes and shapes on the diagram, the route between two tables, and the tables laid out in one of five styles.</td>
-</tr>
-<tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/table-layout.md"><img src="media/table-layout-v3-thumb-v3.webp" width="100%" alt="Table layout"></a></td>
 <td width="50%" valign="bottom" align="center"><a href="docs/tools/badges-and-dock.md"><img src="media/focus-dock-v3-thumb-v3.webp" width="100%" alt="Badges and the dock"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><sub>MODEL VIEW</sub><br><b><a href="docs/tools/table-layout.md">Table layout</a></b><br>Box select, nudge, smart guides and snap to a dot grid, then align, distribute and size tables.</td>
+<td width="50%" valign="top"><sub>WHILE EDITING</sub><br><b><a href="docs/tools/interactions.md">Interactions</a></b><br>Filter, Highlight and None for every visual from the Selection pane, hidden ones included.</td>
 <td width="50%" valign="top"><sub>EVERY CHECK</sub><br><b><a href="docs/tools/badges-and-dock.md">Badges and the dock</a></b><br>One row of badges per visual, and a tab per tool when several checks are on.</td>
+</tr>
+<tr>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/model-notes.md"><img src="media/model-notes-v3-thumb-v3.webp" width="100%" alt="Notes and Trace"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/arrange.md"><img src="media/arrange-v3-thumb-v3.webp" width="100%" alt="Arrange"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><sub>MODEL VIEW</sub><br><b><a href="docs/tools/model-notes.md">Notes and Trace</a></b><br>Notes, text, shapes and containers beside tables, and the route between two tables.</td>
+<td width="50%" valign="top"><sub>MODEL VIEW</sub><br><b><a href="docs/tools/arrange.md">Arrange: lay out the whole model</a></b><br>Every table on the layout placed in one of five styles, previewed first, put back in one click.</td>
+</tr>
+<tr>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/table-layout.md"><img src="media/table-layout-v3-thumb-v3.webp" width="100%" alt="Table layout"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/position-and-size.md"><img src="media/position-and-size-v3-thumb-v3.webp" width="100%" alt="Position and size"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><sub>MODEL VIEW</sub><br><b><a href="docs/tools/table-layout.md">Table layout: box select, snap to grid</a></b><br>Move tables by hand: box select, move several at once, nudge, smart guides and a dot grid to snap to.</td>
+<td width="50%" valign="top"><sub>MODEL VIEW</sub><br><b><a href="docs/tools/position-and-size.md">Position and size: align, distribute, size</a></b><br>Exact X, Y, W and H for the selected tables, Align, Distribute by a gap, and Same width or height.</td>
 </tr>
 </table>
 

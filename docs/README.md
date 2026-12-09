@@ -12,6 +12,7 @@ One page per tool, plus a reference page.
 ## Tools
 
 - [Stencil (Ctrl+Alt+S)](tools/stencil.md): A see-through mock-up layer for laying a page out before you build it.
+- [Scrims (in Stencil, Ctrl+G)](tools/scrims.md): Colored backgrounds behind groups of blocks, and fitting them after the build.
 - [Layout QA (Ctrl+Alt+G)](tools/layout-qa.md): A grid, rulers and labels that mark edges out of line.
 - [Filter map (Ctrl+Alt+F)](tools/filter-map.md): A badge on every visual that lists its filters by level.
 - [Theme check (Ctrl+Alt+T)](tools/theme-check.md): Marks visuals whose formatting differs from the report theme.
@@ -21,9 +22,15 @@ One page per tool, plus a reference page.
 - [Bookmarks (Ctrl+Alt+B)](tools/bookmarks.md): An inspector inside the Bookmarks pane.
 - [Page list (Ctrl+Alt+P)](tools/page-list.md): A searchable list of pages.
 - [Interactions (Ctrl+Alt+I, on by default)](tools/interactions.md): Colors every Edit interactions icon and sets them in one click.
-- [Model view: notes, Trace and Arrange (Ctrl+Alt+N, Ctrl+Alt+O)](tools/model-view.md): Notes, Trace and Arrange (five layout styles, Fit to screen) on the model diagram.
-- [Table layout (Model view, on by default)](tools/table-layout.md): Box select, nudge, smart guides, snap to a dot grid, and a Position and size card that aligns, distributes and sizes tables.
 - [Badges and the dock](tools/badges-and-dock.md): How the check tools share badges and the dock.
+
+## Model view
+
+- [Model view tools](tools/model-view.md): The four tools on the model diagram and how its View, Annotate, Arrange switch works.
+- [Notes and Trace (Ctrl+Alt+N)](tools/model-notes.md): Notes, text, shapes and containers beside tables, and the route between two tables.
+- [Arrange (Ctrl+Alt+O)](tools/arrange.md): Lays out every table on the open layout in one of five styles.
+- [Table layout (on by default)](tools/table-layout.md): Moving tables by hand: box select, moving several at once, nudge, smart guides, snap to a dot grid.
+- [Position and size card](tools/position-and-size.md): Exact X, Y, W and H, Align, Distribute and Same size for the selected tables.
 
 ## Reference
 
