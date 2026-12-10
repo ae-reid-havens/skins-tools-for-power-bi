@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.7.2
+
+Steadier Filter map badges and cards, and a clean Drawings panel in Model view.
+
+### Fixed
+
+- **Filter map badges no longer blink when you first hover them on a page.** Each redraw used to rebuild every badge and its row while the page's filters were still being read. A badge whose content has not changed now stays as it is, and one whose content changed is redrawn at once.
+- **Moving from a held card to another badge shows that badge's card and outlines,** such as the slicer behind a filter. Before, the next card could open without outlining its sources. Closing a card with Esc, or opening another tool, no longer opens the next badge's card, and a color swatch with its own tip keeps it.
+- **Opening the Drawings list in Model view no longer leaves a black band** above the panel. The panel docks below the diagram as before, and the space above it takes the diagram's own background color.
+
+### Changed
+
+- The small tab that joined each badge row to its visual is gone; hovering a badge still outlines its visual.
+
 ## 1.7.1
 
 Writes ask before they save, list every file, and the copies they keep no longer pile up.
