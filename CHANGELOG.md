@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.7.3
+
+A Filter map card opened just after a redraw shows where its filters come from.
+
+### Fixed
+
+- **A Filter map card opened right after the page redraws keeps its slicer and cross-filter sources.** When a redraw kept a badge as it was, a card opened within the next moment could list those rows without their numbered pins or the "from ... (a click)" text, while the outlines on the page were right.
+
 ## 1.7.2
 
 Steadier Filter map badges and cards, and a clean Drawings panel in Model view.
