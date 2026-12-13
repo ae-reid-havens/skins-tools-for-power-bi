@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.8.1
+
+A fix to the readme's button, so this version can go into Windhawk's catalog.
+
+### Fixed
+
+- **The Visit analyticendeavors.com button in the mod's readme now uses an image stored in this repository,** because Windhawk's catalog accepts images only from GitHub and Imgur.
+
 ## 1.8.0
 
 An Analytic Endeavors group on the View ribbon, with links to our website and our other free tools.
