@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.8.0
+
+An Analytic Endeavors group on the View ribbon, with links to our website and our other free tools.
+
+### Added
+
+- **An Analytic Endeavors group sits after Skins on the View ribbon,** with two small buttons: **Our website** and **More free tools**. Each opens analyticendeavors.com in your default browser. Nothing is sent until you click one.
+
 ## 1.7.3
 
 A Filter map card opened just after a redraw shows where its filters come from.
