@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.8.2
+
+A setting to hide the Analytic Endeavors group, and a readme that starts with what the mod does.
+
+### Added
+
+- **Advanced > Hide the Analytic Endeavors group,** a new setting, off by default. Turn it on to hide the group with Our website and More free tools on the View ribbon. Restart Power BI after changing it, as with every setting.
+
+### Changed
+
+- **The mod's readme opens with what the mod does;** the Visit analyticendeavors.com button and the note about Analytic Endeavors follow it.
+- **The mod lists analyticendeavors.com as its homepage** in Windhawk.
+
 ## 1.8.1
 
 A fix to the readme's button, so this version can go into Windhawk's catalog.

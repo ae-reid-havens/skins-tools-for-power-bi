@@ -82,6 +82,7 @@ change; then the settings apply.
 | Layout QA near-miss range, in report pixels | An edge this close to a neighbor's matching edge, or a gap this close to the page's usual gap, is marked as off (default 8) |
 | Palette for Colors | Hex colors separated by commas or spaces, for example #118DFF, #12239E, #E66C37; empty uses the report theme's colors for a Power BI project, else Power BI's default theme colors |
 | Palette tolerance | How far each color channel (0 to 255) may differ from a palette color and still count as on the palette (default 12) |
+| Advanced > Hide the Analytic Endeavors group | Two links on the View ribbon, Our website and More free tools. Turn this on to hide the group (off by default) |
 
 ## What it reads and keeps
 
