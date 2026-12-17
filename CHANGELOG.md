@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.9.0
+
+The Bookmarks pane shows each page as a card, and icons tell pages, groups and bookmarks apart.
+
+### Added
+
+- **By page shows each page as a card.** A page's heading and its bookmarks sit in one box that runs nearly to the pane's edges, so names keep their room.
+- **Icons on every row:** a page on each heading, a folder on each group and a bookmark on each bookmark, with the names lined up.
+- **A group with bookmarks on several pages shows on each of them,** headed with that page's share ("2 of 6") and its bookmarks there under it. Folding it on any page folds the whole group; its first heading keeps Power BI's rename and More options.
+
+### Changed
+
+- **A bookmark's glyphs and the caret that opens what it carries are one button** at the right of the row, with one highlight. The caret shows while you point at the row.
+- **More options takes less room,** leaving more of each name.
+
+### Fixed
+
+- **Stencil blocks deleted from a copied report stay deleted.** A report folder copied from another one takes that report's blocks once; emptying the copy used to bring them back after Power BI restarted.
+
 ## 1.8.3
 
 Fixes to selecting scrims in Stencil, to the Edit scrims bar, and to clicking drawings in Model view.
