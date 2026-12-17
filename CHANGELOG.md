@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.1
+
+### Changed
+
+- **The mod's description of Bookmarks matches what it does now:** the inspector in Power BI's own Bookmarks pane, its page cards, icons and "2 of 6" group headings, and the breakdown on each row's glyphs.
+
 ## 1.9.0
 
 The Bookmarks pane shows each page as a card, and icons tell pages, groups and bookmarks apart.
