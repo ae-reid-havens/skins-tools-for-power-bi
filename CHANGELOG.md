@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.8.3
+
+Fixes to selecting scrims in Stencil, to the Edit scrims bar, and to clicking drawings in Model view.
+
+### Fixed
+
+- **A click on a block in Stencil selects the block,** also when its scrim wraps other blocks. The block's **Scrim** button selects the scrim, and the scrim's bar now starts with a **‹ Block** button that goes back to the block.
+- **The Edit scrims bar no longer sits on top of Stencil's strip.** It takes the strip's place under the page, and the strip comes back when the editor closes, so its Edit scrims and Refit buttons can no longer throw away or overwrite your edits.
+- **Edit scrims offers every scrim color,** with the same menu as Stencil: theme colors, light tints, neutrals and a hex box.
+- **Esc in an Edit scrims x, y, w or h box puts the value back** instead of closing the editor without asking.
+- **Stencil's "scrims off" count stays right** while Edit scrims is open.
+- **The x, y, w and h boxes' arrows match the bar,** dark or light in every skin and in Power BI's own look, and no longer cover the numbers.
+- **Drawings among related tables take clicks in Annotate.** Power BI's layer of relationship lines covered them, so a group frame or shape inside it could not be selected, moved or right-clicked. The lines still take their own clicks.
+
 ## 1.8.2
 
 A setting to hide the Analytic Endeavors group, and a readme that starts with what the mod does.
