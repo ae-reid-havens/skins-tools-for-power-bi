@@ -2,7 +2,7 @@
 
 # Layout QA (Ctrl+Alt+G)
 
-<p align="center"><img src="../../media/layout-qa-v3.webp" alt="Layout QA" width="800"></p>
+<p align="center"><img src="../../media/layout-qa-v4.webp" alt="Layout QA" width="800"></p>
 
 *The grid, the labels and the red marks on a page with a few edges out of line.*
 

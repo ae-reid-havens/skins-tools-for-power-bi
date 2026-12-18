@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.9.2
+
+New recordings of the tools, and help pages that match the current build.
+
+### Changed
+
+- **The README and help pages show the current build.** Sixteen clips are recorded again, with the Analytic Endeavors group on the View ribbon, Bookmarks' page cards and icons, and Stencil's scrim bar.
+- **The menu and view rail page describes the Analytic Endeavors group** and the setting that hides it, and says a tool that is on is lit like Power BI's own buttons.
+- **The Scrims page describes selecting a block inside a scrim,** the **‹ Block** button, and the Edit scrims bar under the page with Stencil's color menu.
+
+### Fixed
+
+- **In Model view's Annotate, a relationship line takes clicks only where it is drawn.** Today Power BI already limits a line's clicks to its stroke; this keeps the inside of a bend clickable if that ever changes.
+
 ## 1.9.1
 
 ### Changed

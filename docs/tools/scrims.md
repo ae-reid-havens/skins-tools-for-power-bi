@@ -2,7 +2,7 @@
 
 # Scrims (in Stencil, Ctrl+G to frame)
 
-<p align="center"><img src="../../media/stencil-templates-v3.webp" alt="Stencil templates and scrims" width="800"></p>
+<p align="center"><img src="../../media/stencil-templates-v4.webp" alt="Stencil templates and scrims" width="800"></p>
 
 *Starting a page from a template with scrims, then framing two blocks in a scrim of their own.*
 
@@ -17,3 +17,8 @@ background image again (with **Let Stencil write report files** on) after the sa
 Convert and a card that names the image file. When the report may hold changes not saved yet, the
 card's button reads **Save and continue**: it saves the whole report, then writes. **Cancel**
 saves and writes nothing.
+
+A click on a block selects the block, even inside a scrim; the block's **Scrim** button selects its
+scrim, and the scrim's bar starts with **‹ Block** to go back. **Edit scrims** takes the strip's
+place under the page while it is open. It offers the same colors as Stencil (theme colors, light
+tints, neutrals and a hex box), and Esc in its x, y, w or h box puts the value back.

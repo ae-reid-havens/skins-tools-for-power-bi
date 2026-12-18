@@ -2,7 +2,7 @@
 
 # Stencil (Ctrl+Alt+S)
 
-<p align="center"><img src="../../media/stencil-v3.webp" alt="Stencil" width="800"></p>
+<p align="center"><img src="../../media/stencil-v4.webp" alt="Stencil" width="800"></p>
 
 *Drawing a page layout as blocks before building it.*
 

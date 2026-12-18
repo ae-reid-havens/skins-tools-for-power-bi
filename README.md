@@ -16,7 +16,7 @@
 
 <p align="center"><b>Make Power BI Desktop look the way you want, and catch layout and design problems before your users do.</b></p>
 
-<p align="center"><img src="media/skin-tools-v3.webp" alt="Layout QA and Colors staying on while the skin changes"></p>
+<p align="center"><img src="media/skin-tools-v4.webp" alt="Layout QA and Colors staying on while the skin changes"></p>
 
 <p align="center"><sub>Layout QA and Colors stay on while the skin changes.</sub></p>
 
@@ -38,48 +38,48 @@ Grouped the way the menu groups them, with the four Model view tools together at
 
 <table>
 <tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/skins.md"><img src="media/skins-v3-thumb-v3.webp" width="100%" alt="Skins"></a></td>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/menu-and-rail.md"><img src="media/view-rail-v3-thumb-v3.webp" width="100%" alt="Menu and view rail"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/skins.md"><img src="media/skins-v4-thumb-v3.webp" width="100%" alt="Skins"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/menu-and-rail.md"><img src="media/view-rail-v4-thumb-v3.webp" width="100%" alt="Menu and view rail"></a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><sub>LOOK</sub><br><b><a href="docs/tools/skins.md">Skins</a></b><br>13 skins for the title bar, ribbon, panes, page tabs and every view. Your report keeps its own theme.</td>
 <td width="50%" valign="top"><sub>LOOK</sub><br><b><a href="docs/tools/menu-and-rail.md">Menu and view rail</a></b><br>Every tool in one menu, and your pinned tools at the bottom of Power BI's view rail.</td>
 </tr>
 <tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/stencil.md"><img src="media/stencil-v3-thumb-v3.webp" width="100%" alt="Stencil"></a></td>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/layout-qa.md"><img src="media/layout-qa-v3-thumb-v3.webp" width="100%" alt="Layout QA"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/stencil.md"><img src="media/stencil-v4-thumb-v3.webp" width="100%" alt="Stencil"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/layout-qa.md"><img src="media/layout-qa-v4-thumb-v3.webp" width="100%" alt="Layout QA"></a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><sub>PLAN</sub><br><b><a href="docs/tools/stencil.md">Stencil</a></b><br>Block out a page on the grid from templates, then turn the blocks into visuals or a background.</td>
 <td width="50%" valign="top"><sub>LAYOUT</sub><br><b><a href="docs/tools/layout-qa.md">Layout QA</a></b><br>A grid and a label on every visual, with edges and gaps a few pixels off marked. Fix moves them into line.</td>
 </tr>
 <tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/filter-map.md"><img src="media/filter-map-v3-thumb-v3.webp" width="100%" alt="Filter map"></a></td>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/theme-check.md"><img src="media/theme-check-v3-thumb-v3.webp" width="100%" alt="Theme check"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/filter-map.md"><img src="media/filter-map-v4-thumb-v3.webp" width="100%" alt="Filter map"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/theme-check.md"><img src="media/theme-check-v4-thumb-v3.webp" width="100%" alt="Theme check"></a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><sub>CHECK</sub><br><b><a href="docs/tools/filter-map.md">Filter map</a></b><br>Which filters reach which visual, with hide, show, lock and unlock for many at once.</td>
 <td width="50%" valign="top"><sub>CHECK</sub><br><b><a href="docs/tools/theme-check.md">Theme check</a></b><br>Visuals formatted away from the report theme, and what the theme would have set.</td>
 </tr>
 <tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/colors.md"><img src="media/colors-v3-thumb-v3.webp" width="100%" alt="Colors"></a></td>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/color-vision.md"><img src="media/color-vision-v3-thumb-v3.webp" width="100%" alt="Color vision"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/colors.md"><img src="media/colors-v4-thumb-v3.webp" width="100%" alt="Colors"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/color-vision.md"><img src="media/color-vision-v4-thumb-v3.webp" width="100%" alt="Color vision"></a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><sub>CHECK</sub><br><b><a href="docs/tools/colors.md">Colors</a></b><br>Colors off your palette and text below accessible contrast, on every visual.</td>
 <td width="50%" valign="top"><sub>CHECK</sub><br><b><a href="docs/tools/color-vision.md">Color vision</a></b><br>Series colors that merge for readers with a color vision deficiency, with safer ones to copy.</td>
 </tr>
 <tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/reading-check.md"><img src="media/reading-check-v3-thumb-v3.webp" width="100%" alt="Reading check"></a></td>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/bookmarks.md"><img src="media/bookmarks-v3-thumb-v3.webp" width="100%" alt="Bookmarks"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/reading-check.md"><img src="media/reading-check-v4-thumb-v3.webp" width="100%" alt="Reading check"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/bookmarks.md"><img src="media/bookmarks-v4-thumb-v3.webp" width="100%" alt="Bookmarks"></a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><sub>CHECK</sub><br><b><a href="docs/tools/reading-check.md">Reading check</a></b><br>Overlapping visuals without Maintain layer order, and header icons against your defaults.</td>
 <td width="50%" valign="top"><sub>CHECK</sub><br><b><a href="docs/tools/bookmarks.md">Bookmarks</a></b><br>What each bookmark sets, inside Power BI's own Bookmarks pane, outlined on the page.</td>
 </tr>
 <tr>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/interactions.md"><img src="media/interactions-pane-v3-thumb-v3.webp" width="100%" alt="Interactions"></a></td>
-<td width="50%" valign="bottom" align="center"><a href="docs/tools/badges-and-dock.md"><img src="media/focus-dock-v3-thumb-v3.webp" width="100%" alt="Badges and the dock"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/interactions.md"><img src="media/interactions-pane-v4-thumb-v3.webp" width="100%" alt="Interactions"></a></td>
+<td width="50%" valign="bottom" align="center"><a href="docs/tools/badges-and-dock.md"><img src="media/focus-dock-v4-thumb-v3.webp" width="100%" alt="Badges and the dock"></a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><sub>WHILE EDITING</sub><br><b><a href="docs/tools/interactions.md">Interactions</a></b><br>Filter, Highlight and None for every visual from the Selection pane, hidden ones included.</td>
