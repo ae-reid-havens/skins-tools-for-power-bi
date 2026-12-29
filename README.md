@@ -109,7 +109,9 @@ Also: a searchable [page list](docs/tools/page-list.md) on the page arrows (Ctrl
 
 Your skin, switches and tool settings, Stencil blocks, templates and removed pages, viewer choices (folded menu sections, the last help tab) and Model view notes kept on this PC are saved in the mod's own storage folder, in a folder for your Windows user that only you, SYSTEM and Administrators can read. Since 1.10 they no longer live in Power BI's browser storage, so a repair or reinstall of Power BI keeps them. Versions before 1.10 kept them in Power BI's localStorage; the first start of 1.10 moves them over and deletes each old copy only after the new file was written and read back.
 
-Disabling the mod keeps them for next time. **Uninstalling the mod, or resetting Windhawk, deletes the mod's storage folder and your settings with it.** Before you uninstall, open the help panel (Ctrl+Alt+H, or Help and keys in the menu) and click **Export my data** at the bottom: it saves everything as one JSON file in your Documents folder.
+Disabling the mod keeps them for next time. **Uninstalling the mod, or resetting Windhawk, deletes the mod's storage folder and your settings with it.** Before you uninstall, open the help panel (Ctrl+Alt+H, or Help and keys in the menu) and click **Export my data** at the bottom: it saves everything as one JSON file where you choose in a Save dialog (Documents the first time).
+
+A few keys can still be written to Power BI's browser storage, and only while they are needed: each change waits in `pbid-store-pending-<view>` until the mod confirms it (so it survives Power BI closing or crashing first), and when the mod's storage cannot take a value for a session, that value is kept in 1.9's old key with a `pbid-store-fallback-<key>` mark beside it. The next start that has the mod's storage folder moves what they hold over and removes them. Any left at the moment you uninstall stay in Power BI's browser profile.
 
 ## Documentation
 

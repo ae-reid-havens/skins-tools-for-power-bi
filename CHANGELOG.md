@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.10.1
+
+Export my data asks where to save, and two fixes from the Windhawk catalog review.
+
+### Changed
+
+- **Export my data opens a Save dialog** that starts in Documents, so you choose where the file goes. Cancel saves nothing.
+
+### Fixed
+
+- **Turning the mod off while a Power BI window or dialog is closing no longer risks a crash.** The mod now waits for that close to finish before it unloads.
+- **The README lists what Skins & Tools can still keep in Power BI's browser storage,** and when each key is removed.
+
 ## 1.10.0
 
 Your Skins & Tools data moves to the mod's own storage, and Theme check and Header check read Power BI's style presets.
