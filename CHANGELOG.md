@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.10.0
+
+Your Skins & Tools data moves to the mod's own storage, and Theme check and Header check read Power BI's style presets.
+
+### Changed
+
+- **Your settings, Stencil blocks, templates, viewer choices and PC notes are saved in the mod's own storage, not in Power BI's browser storage.** A repair, reinstall or reset of Power BI's browser profile keeps them, and large Stencil work no longer runs into the browser's storage limit. The first start moves what 1.9 saved and deletes each old copy only after the new file was written and read back.
+- **Several Power BI windows follow each other's changes** (skin, switches, Stencil blocks, templates) within a few seconds, and two windows editing different reports both keep their work.
+
+### Added
+
+- **Export my data** at the bottom of the help panel saves your settings, Stencil blocks, templates, removed pages, viewer choices and PC notes as one JSON file in your Documents folder. Use it before you uninstall the mod: uninstalling removes the mod's storage folder. It also shows how many values from an older version were kept aside because a newer one was already saved.
+
+### Fixed
+
+- **A closed Power BI window or dialog no longer keeps a timer and a window of the mod's running for the rest of the session.** The mod now lets go of a web view when Power BI closes it.
+- **Theme check compares each visual with the style preset it uses.** The preset the visual chose (or its type's default preset, else Base) comes first, then the theme's style for the type and for every visual. A data label turned off by hand on a chart whose preset turns labels on is now a difference. Each theme value on the card names where it came from (the preset, the theme's style for the visual type, or its style for all visuals), and the card's last line names the preset the visual was compared with. A preset the theme does not have counts as Base.
+- **Theme check says when it reads the last save.** Formatting changed since the last save shows after you save, and the card says so.
+- **The style preset choice itself is no longer listed as a setting,** so it never shows as a difference or as unlike most of the page.
+- **Header check reads the header settings of the visual's style preset** and reports them as the theme's.
+
 ## 1.9.2
 
 New recordings of the tools, and help pages that match the current build.
