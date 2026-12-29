@@ -25561,7 +25561,13 @@ static long long StampMs(const std::wstring& t) {
     SYSTEMTIME st{};
     unsigned y, mo, da, h, mi, se, ms;
     if (t.size() != 19 || swscanf(t.c_str(), L"%4u%2u%2u-%2u%2u%2u-%3u", &y, &mo, &da, &h, &mi, &se, &ms) != 7) return 0;
-    st.wYear = (WORD)y; st.wMonth = (WORD)mo; st.wDay = (WORD)da; st.wHour = (WORD)h; st.wMinute = (WORD)mi; st.wSecond = (WORD)se; st.wMilliseconds = (WORD)ms;
+    st.wYear = (WORD)y;
+    st.wMonth = (WORD)mo;
+    st.wDay = (WORD)da;
+    st.wHour = (WORD)h;
+    st.wMinute = (WORD)mi;
+    st.wSecond = (WORD)se;
+    st.wMilliseconds = (WORD)ms;
     FILETIME ft;
     if (!SystemTimeToFileTime(&st, &ft)) return 0;
     ULARGE_INTEGER u;
