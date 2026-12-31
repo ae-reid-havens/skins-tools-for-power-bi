@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.10.3
+
+One fix from the Windhawk catalog review.
+
+### Fixed
+
+- **Turning the mod off now undoes it in every Power BI window,** including one where Windows refuses the usual way in. Before, such a window kept the mod's page tools until Power BI restarted.
+
 ## 1.10.2
 
 Small fixes from the Windhawk catalog review.
