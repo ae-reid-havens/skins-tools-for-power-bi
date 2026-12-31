@@ -26,11 +26,13 @@ A skin never changes your report. It covers the app around it (title bar, ribbon
 
 You need Windows, Power BI Desktop (installer or Microsoft Store build) and [Windhawk](https://windhawk.net).
 
-1. Download `pbid-tweaks.wh.cpp` from the [latest release](https://github.com/ae-reid-havens/skins-tools-for-power-bi/releases/latest).
-2. In Windhawk, choose **Create a New Mod**, replace everything in the editor with the file's contents, click **Compile Mod**, then **Exit Editing Mode**.
-3. Start Power BI Desktop. Press **Ctrl+Alt+K** for the menu, or pick a skin at the right end of the **View** ribbon.
+1. In Windhawk, open **Explore** and search for "Skins & Tools for Power BI", or open [the mod's page](https://windhawk.net/mods/pbid-tweaks).
+2. Click **Install**.
+3. Restart Power BI Desktop. Press **Ctrl+Alt+K** for the menu, or pick a skin at the right end of the **View** ribbon.
 
-The mod is on its way into Windhawk's catalog; once it is listed, you can install it from Windhawk's **Explore** tab instead.
+The catalog can be a version behind the [latest release](https://github.com/ae-reid-havens/skins-tools-for-power-bi/releases/latest). To install the newest version by hand, download `pbid-tweaks.wh.cpp` from the release. In Windhawk, choose **Create a New Mod**, replace everything in the editor with the file's contents, click **Compile Mod**, then **Exit Editing Mode** and restart Power BI Desktop.
+
+Windhawk treats the catalog copy and a copy installed by hand as two separate mods. Keep only one of them turned on: when you switch, turn the other one off first.
 
 ## What it adds
 
@@ -111,7 +113,7 @@ Your skin, switches and tool settings, Stencil blocks, templates and removed pag
 
 Disabling the mod keeps them for next time. **Uninstalling the mod, or resetting Windhawk, deletes the mod's storage folder and your settings with it.** Before you uninstall, open the help panel (Ctrl+Alt+H, or Help and keys in the menu) and click **Export my data** at the bottom: it saves everything as one JSON file where you choose in a Save dialog (Documents the first time).
 
-A few keys can still be written to Power BI's browser storage, and only while they are needed: each change waits in `pbid-store-pending-<view>` until the mod confirms it (so it survives Power BI closing or crashing first), and when the mod's storage cannot take a value for a session, that value is kept in 1.9's old key with a `pbid-store-fallback-<key>` mark beside it. The next start that has the mod's storage folder moves what they hold over and removes them. Any left at the moment you uninstall stay in Power BI's browser profile.
+A few keys can still be written to Power BI's browser storage, and only while they are needed: each change waits in `pbid-store-pending-<view>` until the mod confirms it (so it survives Power BI closing or crashing first), and when the mod's storage cannot take a value for a session, that value is kept in 1.9's old key with a `pbid-store-fallback-<key>` mark beside it. The next start that has the mod's storage folder moves what they hold over and removes them. A value over the storage size cap stays in the old key until it is small enough. Any left at the moment you uninstall stay in Power BI's browser profile.
 
 ## Documentation
 

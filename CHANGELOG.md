@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.10.2
+
+Small fixes from the Windhawk catalog review.
+
+### Fixed
+
+- **An export saved after a long wait in the Save dialog now says "Saved".** Before, a save made more than 10 minutes after the click wrote the file without a message.
+- **If Windows can't put an export in place of the file you chose to replace, the message names the file that holds it,** so the export isn't lost.
+- **Turning the mod off closes only the Save dialog,** not other windows on its thread.
+- **The README says that a value too large for the mod's storage stays in Power BI's browser storage** until it is small enough.
+
 ## 1.10.1
 
 Export my data asks where to save, and two fixes from the Windhawk catalog review.
